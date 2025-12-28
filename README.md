@@ -1,16 +1,49 @@
-# React + Vite
+# Fich Transport Website - Jasa Angkut Jogja 🚚
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Selamat datang di repositori website **Fich Transport**, penyedia jasa angkut barang terpercaya di wilayah Yogyakarta.
 
-Currently, two official plugins are available:
+## 📝 Deskripsi Proyek
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Website ini adalah sebuah *landing page* statis yang dirancang modern dan responsif. Tujuannya adalah untuk mempromosikan layanan jasa angkut (pindahan kos, kirim barang, sewa pickup) dengan tampilan yang profesional dan *user-friendly*. Website ini memudahkan calon pelanggan untuk memahami layanan yang ditawarkan, melihat transparansi harga, dan langsung menghubungi admin melalui WhatsApp.
 
-## React Compiler
+## ✨ Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Desain Responsif & Modern**: Tampilan yang menyesuaikan dengan sempurna di perangkat Desktop, Tablet, maupun HP.
+- **Navigasi Smooth Scrolling**: Perpindahan antar seksi halaman yang halus tanpa *loading* ulang.
+- **Integrasi Google Maps**: Menampilkan lokasi fisik kantor secara interaktif.
+- **Tombol WhatsApp Sticky**: Memudahkan pelanggan menghubungi admin kapan saja dari halaman manapun.
+- **Informasi Terstruktur**: Bagian Layanan, Harga, dan Cara Pesan yang tersusun rapi.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack (Teknologi)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Proyek ini dibangun menggunakan teknologi web modern untuk performa maksimal dan kemudahan pengembangan:
+
+- **[React.js](https://react.dev/) (v19)**: Library utama untuk membangun antarmuka pengguna berbasis komponen yang modular.
+- **[Vite](https://vitejs.dev/)**: *Build tool* yang sangat cepat untuk pengalaman *development* yang efisien dan *build* produksi yang optimalk.
+- **[Tailwind CSS](https://tailwindcss.com/) (v3)**: Framework CSS *utility-first* yang digunakan untuk styling seluruh tampilan website dengan cepat dan konsisten.
+- **PostCSS & Autoprefixer**: Menangani kompatibilitas CSS di berbagai browser.
+
+## 🚀 Cara Menjalankan Project
+
+Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal Anda:
+
+1.  **Clone atau Download** repositori ini.
+2.  Buka terminal di folder proyek.
+3.  **Instal Dependensi**:
+    ```bash
+    npm install
+    ```
+4.  **Jalankan Mode Development**:
+    ```bash
+    npm run dev
+    ```
+    Aplikasi akan berjalan di `http://localhost:5173`.
+
+5.  **Build untuk Produksi**:
+    ```bash
+    npm run build
+    ```
+    Hasil build akan tersedia di folder `dist/`.
+
+---
+© 2024 Fich Transport Jogja.
