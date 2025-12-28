@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gradient-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, #0D9488, #F59E0B);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
